@@ -1948,6 +1948,8 @@ function initMiniMap() {
 }
 
 function render() {
+  const ad = document.getElementById("acmePracticeEnd");
+  if (ad) ad.hidden = !(state.currentStep === routeSteps.length - 1 || routeSteps[state.currentStep]?.id === "finish");
   const step = routeSteps[state.currentStep];
   const progress = ((state.currentStep + 1) / routeSteps.length) * 100;
 
