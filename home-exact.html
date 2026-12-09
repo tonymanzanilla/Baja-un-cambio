@@ -478,6 +478,13 @@
     #c6 { left: 70%; top: 61%; }
     #c7 { left: 82%; top: 72%; }
   }
+
+.home-action--classes {background:linear-gradient(#ffd05a,#efa12b);color:#252019;text-shadow:none}
+#buttons {width:min(1160px,94vw);gap:16px;bottom:6%}
+.home-action {width:auto;flex:1;font-size:clamp(16px,1.5vw,22px);padding:14px;grid-template-columns:44px 1fr;gap:10px}
+.home-action-icon {width:44px;height:48px;font-size:30px}
+#subtitle {bottom:23%;white-space:normal;width:90%;text-align:center}
+@media(max-width:700px){#buttons{flex-direction:column;bottom:3%;gap:10px;width:90%}.home-action{width:100%;min-height:66px;font-size:18px;padding:8px 16px}#subtitle{display:none}#island-wrap{top:40%}#island-wrap img{width: min(150vw,700px)}#title-wrap{top:0%}#title-wrap{width:90vw}#title-wrap img{width:100%}}
 </style>
 </head>
 <body>
@@ -506,7 +513,7 @@
   </div>
 
   <div id="buttons" data-sx="0.008" data-sy="0.006">
-    <button class="home-action home-action--practice" type="button" aria-label="Practica circuito en CABA">
+    <button class="home-action home-action--practice" type="button" aria-label="Practicá simulador virtual en CABA">
       <span class="home-action-icon" aria-hidden="true">
         <svg viewBox="0 0 64 64" role="img">
           <path d="M21 47h22l-4-15H25z" fill="#f7f2e8" stroke="#3b2519" stroke-width="3" stroke-linejoin="round"/>
@@ -516,8 +523,9 @@
           <path d="M23 40h18" fill="none" stroke="#f37435" stroke-width="4" stroke-linecap="round"/>
         </svg>
       </span>
-      <span class="home-action-label">Practica circuito<br>en CABA</span>
+      <span class="home-action-label">Practicá simulador<br>virtual en CABA</span>
     </button>
+    <button class="home-action home-action--classes" type="button" aria-label="Clases de manejo económicas"><span class="home-action-icon" aria-hidden="true">🚘</span><span class="home-action-label">Clases de manejo<br>económicas</span></button>
     <button class="home-action home-action--theory" type="button" aria-label="Generador de examenes">
       <span class="home-action-icon" aria-hidden="true">
         <svg viewBox="0 0 64 64" role="img">
@@ -556,9 +564,10 @@
   homeButtons[0]?.addEventListener('click', () => {
     window.parent.location.href = './index.html?view=practice';
   });
-  homeButtons[1]?.addEventListener('click', () => {
+  homeButtons[2]?.addEventListener('click', () => {
     window.parent.location.href = './index.html?view=theory';
   });
+  homeButtons[1]?.addEventListener('click', () => { window.parent.location.href = './clases-de-manejo-caba.html'; });
   function tick() {
     lx += (mx-lx)*0.07; ly += (my-ly)*0.07;
     const dx=lx-cx, dy=ly-cy;
