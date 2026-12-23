@@ -1,15 +1,16 @@
-
-.acme-banner{position:relative;isolation:isolate;display:grid;grid-template-columns:200px minmax(0,1fr) 240px;align-items:center;gap:24px;min-height:240px;padding:30px 34px;margin:28px 0;border-radius:22px;overflow:hidden;background:#087fc9 url('./assets/home/sky.png') center/cover;color:white;box-shadow:0 15px 35px #00245126;font-family:Outfit,Arial,sans-serif;text-align:left;box-sizing:border-box;width:100%}
-.acme-banner *{box-sizing:border-box}.acme-banner[hidden]{display:none!important}
-.acme-cloud{position:absolute;z-index:-1;width:300px;pointer-events:none;opacity:.85}.acme-cloud.c1{left:-80px;bottom:-95px;width:380px}.acme-cloud.c2{right:-100px;top:-90px;opacity:.4}
-.acme-copy h2{font-family:Outfit,Arial,sans-serif;font-size:clamp(25px,3vw,39px);font-weight:800;line-height:1.04;letter-spacing:-1px;margin:0;color:white;text-wrap:balance}
-.acme-copy .acme-sub{display:block;color:#ffed8b;font-size:clamp(18px,2vw,25px);font-weight:800;line-height:1.2;margin-top:12px;letter-spacing:.2px}
-.acme-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#25d366;color:#07351a;border-radius:12px;padding:17px 15px;font:700 17px/1.2 Outfit,Arial,sans-serif;text-decoration:none;box-shadow:0 5px 0 #087a38;transition:transform .15s,background .15s;min-height:56px}.acme-cta:hover{background:#4be889;transform:translateY(-2px)}.acme-cta:focus-visible{outline:3px solid white;outline-offset:5px}.acme-cta svg{width:26px;height:26px;flex-shrink:0}
-.acme-adlabel{position:absolute;right:18px;top:12px;font-size:10px;letter-spacing:1.5px;color:#ffffffb3;text-transform:uppercase}
-.acme-logo-wrap{height:155px;position:relative;display:flex;align-items:center;justify-content:center}.acme-logo-wrap:before{content:'';position:absolute;height:100px;width:2px;top:-50px;background:#27382c;left:50%;transform:rotate(3deg);transform-origin:top}
-.acme-logo{display:block;position:relative;width:180px;height:95px;background:url('./assets/car-cockpit-ux.png') -1134px -240px / 2133px 1211px;clip-path:polygon(48% 0,54% 0,61% 16%,90% 19%,91% 30%,100% 29%,91% 80%,43% 92%,19% 100%,0 84%,8% 67%,0 49%,8% 25%,25% 16%,42% 18%);transform:rotate(-5deg)}
-.acme-world{width:225px;max-width:100%;display:block;filter:drop-shadow(0 12px 10px #00326d40)}
-.acme-v2{grid-template-columns:210px minmax(0,1fr) 240px}.acme-v2 .acme-brand{font-weight:700;letter-spacing:2px;font-size:13px;margin:0 0 10px;color:white}.acme-v2 .acme-brand b{font-style:italic;font-size:23px;letter-spacing:-1px;color:#fff1a5}.acme-v2 .acme-logo-wrap{height:70px;width:120px;margin-bottom:4px}.acme-v2 .acme-logo{transform:scale(.62);transform-origin:left center;position:absolute;left:0}.acme-v2 .acme-logo-wrap:before{display:none}
-.acme-completion{grid-column:1/-1;min-width:0}.acme-completion[hidden]{display:none!important}
-@media(max-width:1000px){.acme-banner,.acme-v2{grid-template-columns:150px minmax(0,1fr);gap:12px 22px;padding:26px}.acme-cta{grid-column:2;justify-self:start;margin-top:5px}.acme-logo-wrap,.acme-world{grid-row:1/3}.acme-world{width:170px}.acme-logo{transform:scale(.8) rotate(-5deg)}.acme-copy h2{font-size:30px}.acme-v2 .acme-logo-wrap{grid-row:auto}}
-@media(max-width:540px){.acme-banner,.acme-v2{grid-template-columns:1fr;gap:12px;padding:24px;min-height:0;text-align:center;border-radius:18px}.acme-logo-wrap{grid-row:auto;height:90px;margin-top:0}.acme-logo-wrap:before{top:-55px;height:82px}.acme-logo{transform:scale(.95) rotate(-5deg)}.acme-copy h2{font-size:30px;line-height:1.06}.acme-copy .acme-sub{font-size:20px;margin-top:12px}.acme-cta{grid-column:1;justify-self:stretch;margin-top:9px;font-size:17px}.acme-world{grid-row:auto;width:200px;margin:0 auto -8px}.acme-v2 .acme-logo-wrap{display:none}.acme-v2 .acme-brand{margin:4px 0 8px}.acme-cloud.c1{bottom:-100px}.acme-adlabel{font-size:9px}}
+.acme-completion{grid-column:1/-1;min-width:0}
+.acme-completion[hidden]{display:none!important}
+[data-acme-banner]{container-type:inline-size;min-width:0}
+.b2c-ad{display:grid;grid-template-columns:20% 1fr auto;align-items:center;gap:2.4cqw;margin:24px 0;padding:28px 3cqw;border-radius:24px;background:linear-gradient(100deg,#00326022,#002fba66),url('./assets/home/sky.png') center/cover;color:#fff;font:500 17px/1.35 Outfit,sans-serif;text-align:left;box-shadow:0 7px 0 #113d6c}
+.b2c-art{width:100%;filter:drop-shadow(0 10px 8px #00286466)}
+.b2c-ad small{font:800 12px Outfit,sans-serif;letter-spacing:.12em;color:white}
+.b2c-ad h2{font:900 clamp(28px,3.5cqw,46px)/1.04 Outfit,sans-serif;letter-spacing:-.035em;color:#ffd15a;text-shadow:1px 3px #11283a;margin:8px 0 12px;max-width:none;text-wrap:balance}
+.b2c-ad p{font:500 17px/1.35 Outfit,sans-serif;color:white;margin:0}
+.b2c-action{display:grid;justify-items:center}
+.b2c-action strong{font:800 21px Outfit,sans-serif;color:white}
+.b2c-action a{color:white;text-decoration:underline;font-size:15px}
+.b2c-action .b2c-chat{display:flex;gap:8px;align-items:center;margin:15px 0 5px;border:2px solid #12292b;border-radius:16px;background:#ffcf57;box-shadow:0 5px #12292b,inset 0 3px #ffe5a2;padding:14px 17px;color:#12292b;font:900 16px Outfit,sans-serif;text-decoration:none;justify-content:center}
+.b2c-chat svg{width:22px;flex:none}
+.b2c-chat:hover{background:#ffe38f;transform:translateY(-2px)}
+@container(max-width:850px){.b2c-ad{grid-template-columns:30% 1fr;padding:24px;gap:18px}.b2c-art{grid-row:span 2}.b2c-action{justify-items:start}}
+@container(max-width:540px){.b2c-ad{display:flex;flex-direction:column;text-align:center;padding:20px 14px;gap:15px}.b2c-art{width:135px}.b2c-action{justify-items:center}.b2c-ad h2{font-size:30px}.b2c-ad small{font-size:11px}.b2c-chat{padding-inline:9px!important}}

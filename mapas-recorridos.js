@@ -43,6 +43,7 @@ function fitRouteAtlasCircuit(circuitId) {
   }
 
   routeAtlasState.activeCircuitId = circuitId;
+  window.dispatchEvent(new CustomEvent("b2c-route", {detail: circuitId}));
   routeAtlasState.map.fitBounds(bounds, {
     top: 72,
     right: 72,
@@ -94,6 +95,7 @@ function renderRouteAtlasList() {
   allButton.textContent = "Ver todos los recorridos";
   allButton.addEventListener("click", () => {
     routeAtlasState.activeCircuitId = null;
+  window.dispatchEvent(new CustomEvent("b2c-route", {detail: null}));
     atlasElements.list?.querySelectorAll("button").forEach((button) => button.classList.remove("active"));
     allButton.classList.add("active");
     routeAtlasState.linesByCircuit.forEach((line) => {
