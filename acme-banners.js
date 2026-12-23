@@ -1,8 +1,8 @@
 (() => {
 const phone='5491173556626';
 const icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.8 11.6a8.8 8.8 0 0 1-13.1 7.7L3 20.5l1.3-4.6a8.8 8.8 0 1 1 16.5-4.3Z"/><path d="M8.2 7.5c.5-.3 1.1 1.7 1.3 2s-.5.9-.7 1.1c.7 1.5 1.8 2.6 3.4 3.3.3-.4.9-1.2 1.2-1.1l2.1 1c.4.3-.1 1.7-.6 2-2.5 1.4-8.6-3.3-8.2-6.5.1-.8.7-1.6 1.5-1.8Z"/></svg>';
-const areas={'comuna 11':'Villa Devoto','comuna 10':'Floresta','comuna 12':'Villa Urquiza','comuna 4':'Barracas',chacarita:'Chacarita'};
-const art={'Recoleta':'isla-recoleta-480.webp','Núñez':'isla-monumental-480.webp','Saavedra':'isla-saavedra-480.webp'};
+const areas={'comuna 9':'Parque Avellaneda','comuna 11':'Villa Devoto','comuna 10':'Floresta','comuna 12':'Villa Urquiza','comuna 4':'Barracas',chacarita:'Chacarita'};
+const art={'Villa Devoto':'isla-devoto.webp','Recoleta':'isla-recoleta-480.webp','Núñez':'isla-monumental-480.webp','Saavedra':'isla-saavedra-480.webp'};
 const circuits=window.DRIVING_CIRCUITS||[];
 const observer=new IntersectionObserver(entries=>{
   for(const {target,intersectionRatio} of entries){
