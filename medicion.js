@@ -17,7 +17,16 @@
   document.addEventListener('click',event=>{
     const link = event.target.closest('a');
     if (!link) return;
-    if (link.dataset.package) b2cTrack('whatsapp_clases_click',{package:link.dataset.package,placement:'pagina_clases'});
+    if (link.dataset.package) {
+      const areas = {
+        'villa-devoto':'Villa Devoto', 'villa-urquiza':'Villa Urquiza',
+        barracas:'Barracas', floresta:'Floresta', chacarita:'Chacarita'
+      };
+      const slug = location.pathname.match(/\/clases-de-manejo-([a-z-]+)\.html$/)?.[1];
+      b2cTrack('whatsapp_clases_click',{
+        package:link.dataset.package, placement:'pagina_clases', lesson_area:areas[slug] || 'CABA'
+      });
+    }
     if (link.matches('[data-join]')) b2cTrack('instructor_link_click',{placement:location.pathname});
     if (link.matches('[data-apply]')) b2cTrack('whatsapp_instructor_click',{placement:'instructores'});
   });
